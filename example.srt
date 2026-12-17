@@ -1,0 +1,9 @@
+1
+00:00:01,120 --> 00:00:04,960
+雨停了，站台上只剩下最后一盏灯。
+The rain stopped. One light stayed on.
+
+2
+00:00:05,000 --> 00:00:08,000
+The last train leaves in 3.5 minutes. 🚉
+末班车还有3.5分钟就要出发了。
